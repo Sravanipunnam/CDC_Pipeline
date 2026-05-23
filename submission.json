@@ -1,0 +1,5 @@
+{
+  "apiBaseUrl": "http://localhost:8000",
+  "searchIndexUrl": "http://localhost:7700",
+  "searchIndexApiKey": "masterKey123"
+}
